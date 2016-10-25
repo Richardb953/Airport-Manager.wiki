@@ -3,7 +3,7 @@
 **1st milestone evaluation submitted: Thur 3. 11. 15:59**
 
 # Project Requirements:
-* [ ] create a project in a Github repository that is publicly accessible (for read) choose a short and descriptive name. Create some project wiki to publish other information for your project.
+* [x] create a project in a Github repository that is publicly accessible (for read) choose a short and descriptive name. Create some project wiki to publish other information for your project.
 * [ ] on the project wiki there will be a project description, a use case diagram and a class diagram for entity classes. There will be at least two user roles in the use case diagram. Associations between entities will be present in the class diagram.  
 * [ ] create 4 entity classes for your project.
 * [ ] create a DAO layer interface (with proper javadoc).
