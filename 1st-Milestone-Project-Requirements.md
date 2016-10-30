@@ -4,8 +4,8 @@
 
 # Project Requirements:
 * [x] create a project in a Github repository that is publicly accessible (for read) choose a short and descriptive name. Create some project wiki to publish other information for your project.
-* [ ] on the project wiki there will be a project description, a use case diagram and a class diagram for entity classes. There will be at least two user roles in the use case diagram. Associations between entities will be present in the class diagram.  
-* [ ] create 4 entity classes for your project.
+* [x] on the project wiki there will be a project description, a use case diagram and a class diagram for entity classes. There will be at least two user roles in the use case diagram. Associations between entities will be present in the class diagram.  
+* [x] create 4 entity classes for your project.
 * [ ] create a DAO layer interface (with proper javadoc).
 * [ ] create the JPA implementation of the DAO classes (CRUD operations are enough for the first checkpoint).
 * [ ] create unit tests for DAO classes (use in-memory database).
