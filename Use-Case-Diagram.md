@@ -1,1 +1,1 @@
-![Use Case Diagram](https://github.com/Richardb953/Airport-Manager/blob/uml-and-class-diagram/UML/UseCaseDiagram.jpg?raw=true)
+![Use Case Diagram](https://github.com/Richardb953/Airport-Manager/blob/develop/UML/UseCaseDiagram.jpg?raw=true)
