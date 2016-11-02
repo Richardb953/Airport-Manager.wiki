@@ -14,9 +14,9 @@ evaluation submitted: **Tue 29.11.2016 15:59**
     * Facade layer is used to drive transactions;
 * Change layout of your project to Multimodule Maven project (tutorial here http://maven.apache.org/guides/getting-started/index.html)   
 Your project should have **3 separate modules:**
-         1. DAO layer
-         1. Service Layer and Facade Layer implementation
-         1. API layer - just DTOs and facade interfaces!
+     1. DAO layer
+     1. Service Layer and Facade Layer implementation
+     1. API layer - just DTOs and facade interfaces!
 * Facade layer will use Service layer and Service layer will use DAO layer;
 * Make sure that DataAccessException or its subclass is thrown in case of any exception on a the DAO layer;
 * Implement simple unit tests for facade layer. Just one simple test per method is enough. This is mainly so that it’s easy to verify the Facade layer works;
