@@ -1,5 +1,5 @@
-project done: **Fri 25.11.2016 23:59**</br> 
-evaluation submitted: **Tue 29.11.2016 15:59**</br> 
+project done: **Fri 25.11.2016 23:59**<br/> 
+evaluation submitted: **Tue 29.11.2016 15:59**<br/> 
 
 # Project Requirements:
 
