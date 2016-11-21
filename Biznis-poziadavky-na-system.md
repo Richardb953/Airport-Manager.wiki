@@ -39,13 +39,13 @@ malo by sa mi zobrazit prave 5 stewardov, pretoze zvysnych 5 je v tom case v KE
 ***
 10. system by mi nemal povolit vytvorit let ked nemam dostupne lietadlo resp. let moze existovat ale ma svoj stav v systeme podla coho viem predpokladat okolnosti???
 ***
-11. system by ma mal upozornit ak s nejakym lietadlom pocitam v case x-y ale tento cas co i len v 1 minute prekryva prave iny let s totoznym lietadlom napr lietadlo prilieta do BA o 17.00 ale ja chcem ho pouzit o 16.55 na iny let
+11. * system by ma mal upozornit ak s nejakym lietadlom pocitam v case x-y ale tento cas co i len v 1 minute prekryva prave iny let s totoznym lietadlom napr lietadlo prilieta do BA o 17.00 ale ja chcem ho pouzit o 16.55 na iny let
 ***
-b lietadlo nebude v case na nasom letisku - lietadlo letelo do KE a nebol vytvoreny let na jeho navrat
+* b lietadlo nebude v case na nasom letisku - lietadlo letelo do KE a nebol vytvoreny let na jeho navrat
 ***
-c lietadlo ma naplanovany dalsi let ktory moze ohrozit jeho dostupnost u nas - t.j. chceme lietadla dostupne u nas o 02.00 ale nemali by sme ratat s lietadlom ktore o 23.00 let do ZN a neexistuje let ktory nam ho posle o 00.00 spat
+* c lietadlo ma naplanovany dalsi let ktory moze ohrozit jeho dostupnost u nas - t.j. chceme lietadla dostupne u nas o 02.00 ale nemali by sme ratat s lietadlom ktore o 23.00 let do ZN a neexistuje let ktory nam ho posle o 00.00 spat
 ***
-d letiskovy system pocita len s lietadlami ktore vieme ze sa u nas nachadzaju a nemaju naplanovany let prekryvajuci cas (t.j ak mi lietadlo odleti o 18-19 z BA do KE nemozem pocitat s lietadlom o 19.10 z BA do ZN lebo sa nachadza v KE)
+* d letiskovy system pocita len s lietadlami ktore vieme ze sa u nas nachadzaju a nemaju naplanovany let prekryvajuci cas (t.j ak mi lietadlo odleti o 18-19 z BA do KE nemozem pocitat s lietadlom o 19.10 z BA do ZN lebo sa nachadza v KE)
 ***
 12. so stewardami plati to iste co s lietadlami na danom letisku
 ***
