@@ -51,4 +51,5 @@ malo by sa mi zobrazit prave 5 stewardov, pretoze zvysnych 5 je v tom case v KE
 ***
 13. do letu vieme pridavat pasazierov - meno pasaziera ma nezaujima - pocet pasazierov nesmie prekrocit kapacitu lietadla
 -neexistuje let bez prideleneho lietadla (ak by existoval neviem don pridavat pasazierov pokial letu nepridelim lietadlo)
+***
 
