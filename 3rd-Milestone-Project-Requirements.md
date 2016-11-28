@@ -33,4 +33,5 @@ evaluation submitted: **Tue 20.12.2016 23:59**
     - -1 points if there are test failures;
     - minimally -1 point for each of the unmet project requirements;
     - -1 point for each occurrence of a team member not contributing enough;
+
 If a team member was not contributing at all, or very little, you should explicitly say this in your evaluation report. Tutor will follow up on this information;
