@@ -27,11 +27,11 @@ evaluation submitted: **Tue 20.12.2016 23:59**
 
 ## Evaluation Checklist:
 
-- The maximum number of points that you can assign for this milestone are **10 points**;
-- Make sure to test the application mainly from the user perspective. Your evaluation report should list bugs in the system. This buglist will be used during final defense to make sure they are not present anymore;
-    - -1 points if it is not possible to compile the project and run tests using “mvn clean install”;
-    - -1 points if there are test failures;
-    - minimally -1 point for each of the unmet project requirements;
-    - -1 point for each occurrence of a team member not contributing enough;
+The maximum number of points that you can assign for this milestone are **10 points**;   
+Make sure to test the application mainly from the user perspective. Your evaluation report should list bugs in the system. This buglist will be used during final defense to make sure they are not present anymore;
+- -1 points if it is not possible to compile the project and run tests using “mvn clean install”;
+- -1 points if there are test failures;
+- minimally -1 point for each of the unmet project requirements;
+- -1 point for each occurrence of a team member not contributing enough;
 
 If a team member was not contributing at all, or very little, you should explicitly say this in your evaluation report. Tutor will follow up on this information;
