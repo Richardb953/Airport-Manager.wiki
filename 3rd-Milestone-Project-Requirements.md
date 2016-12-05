@@ -13,7 +13,7 @@ evaluation submitted: **Tue 20.12.2016 23:59**
     - Your user interface should use either **Facade layer** or **REST layer** to access the system. Do not directly access database and do not directly use **Service layer**.
     - The web interface layer may reside in separate maven module (if this is helpful).
     - Each member of the team must implement (mostly independently, without copy-pasting) part of user interface. Including controller and view.
-- REST layer @xkrejci7:
+- REST layer:
     - Your application should have a basic REST interface.
     - At least one entity and operations on that entity must be exposed.
     - This is mainly to demonstrate you can implement this, it’s not necessary to have all application functions accessible through this interface.
