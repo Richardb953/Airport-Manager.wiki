@@ -2,7 +2,7 @@ Welcome to the Airport-Manager wiki!
 This wiki provides further information about PA165 Enterprise Java project.
 
 ## Running Airport-Manager
-In folder Airport-Manager run:  `mvn clean install && tomcat7:run`    
+In folder Airport-Manager run:  `mvn clean install && mvn tomcat7:run`    
 Airport-manager runs on: [`http://localhost:8082/pa165`  ](http://localhost:8082/pa165)
 
 ## Login credentials
