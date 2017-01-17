@@ -20,6 +20,7 @@ Can view only Flights. Is able to create, update, delete flights with existing s
 
 ## Rest interface
 Runs on: [`http://localhost:8082/pa165/rest`](http://localhost:8082/pa165/rest)
+
 Project implements REST API for entities **Steward** and **Airport** and basic GET method for entities **Flight** and **Airplane**
 
 
