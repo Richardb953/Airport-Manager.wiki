@@ -44,8 +44,8 @@ Project implements REST API for entities:
 | Get airport | `/airports/city/{iata}` | GET   | Airport iata |    |
 | Get airport | `/airports/city/{name}` | GET   | Airport name |    |
 | Delete airport | `/airports/id/{id}` | DELETE | Airport ID |    |
-| Create new airport| `/airports/create` | POST |  | {"iata": "iata", "name": "name", "country": "country", "city": "city" }   |
-| Update airport | `/airports/id/{id}` | PUT | Airport ID | {"iata": "iata2", "name": "name2", "country": "country2", "city": "city2" }   |
+| Create new airport| `/airports/create` | POST |  | {"iata": "iata", "name": "name", "country": "country", "city": "city"}   |
+| Update airport | `/airports/id/{id}` | PUT | Airport ID | {"iata": "iata2", "name": "name2", "country": "country2", "city": "city2"}   |
 
 ### Example usage commands:
 ```
