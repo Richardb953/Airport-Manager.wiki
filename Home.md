@@ -52,7 +52,7 @@ Project implements REST API for entities:
 curl -i -X GET http://localhost:8082/pa165/rest/airports
 ```
 ```
-curl -i -X DELETE http://localhost:8082/pa165/rest/airports/id/1
+curl -i -X DELETE http://localhost:8082/pa165/rest/stewards/id/11
 ```
 ```
 curl -X POST -i -H "Content-Type: application/json" --data '{"iata": "iata", "name": "name", "country": "country", "city": "city" }' http://localhost:8082/pa165/rest/airports/create
