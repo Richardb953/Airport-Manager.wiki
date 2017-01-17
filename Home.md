@@ -21,7 +21,26 @@ Can view only Flights. Is able to create, update, delete flights with existing s
 ## Rest interface
 Runs on: [`http://localhost:8082/pa165/rest`](http://localhost:8082/pa165/rest)
 
-Project implements REST API for entities **Steward** and **Airport** and basic GET method for entities **Flight** and **Airplane**
+Project implements REST API for entities:
+* **Steward** and methods GET, PUT, POST, DELETE
+* **Airport** and methods GET, PUT, POST, DELETE
+* **Flight** and method GET
+* **Airplane** and method GET
+
+| Title        | URL           | Method |  Params  | Data params (JSON) |
+| ------------- |:-----------------------------------:| :-----:|:--------:| :-----:|
+| Get all stewards | `/stewards/` | GET   |  |    |
+| Get steward | `/stewards/id/{id}` | GET   | Steward ID |    |
+| Get steward | `/stewards/name/{firstname}/{lastname}` | GET   | First name, Last name |    |
+| Delete steward | `/stewards/id/{id}` | DELETE | Steward ID |    |
+| Create new steward | `/stewards/create` | POST |  | {"firstName": "firstName", "lastName":"lastName", "flights":[]}   |
+| Update steward | `/stewards/id/{id}` | PUT | Steward ID | {"firstName": "firstNameUpdate", "lastName":"lastNameUpdate", "flights":[]}   |
+
+
+| Get team      | `/{id}` |   GET   |  Team ID  |      |
+| Create new team | `/` |  POST |    |  { "id": ID_NUMBER, "name": "TEAM_NAME"}  |
+| Update team | `/{id}` |  PUT |  Team ID  |  |
+| Create new team | `/{id}` |  DELETE |  Team ID  |   |
 
 
 
