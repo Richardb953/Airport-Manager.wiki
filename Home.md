@@ -58,7 +58,7 @@ curl -i -X DELETE http://localhost:8082/pa165/rest/stewards/id/11
 curl -X POST -i -H "Content-Type: application/json" --data '{"iata": "iata", "name": "name", "country": "country", "city": "city" }' http://localhost:8082/pa165/rest/airports/create
 ```
 ```
-curl -i -X GET http://localhost:8082/pa165/rest/stewards
+curl -i -X GET http://localhost:8082/pa165/rest/stewards/name/Peter/Marek
 ```
 
 ## Team members
