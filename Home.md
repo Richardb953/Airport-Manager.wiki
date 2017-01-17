@@ -28,20 +28,22 @@ Project implements REST API for entities:
 * **Airplane** and method GET
 
 | Title        | URL           | Method |  Params  | Data params (JSON) |
-| ------------- |:-----------------------------------:| :-----:|:--------:| :-----:|
+| ------------- |:------------:| :-----:|:--------:| :-----:|
 | Get all stewards | `/stewards/` | GET   |  |    |
 | Get steward | `/stewards/id/{id}` | GET   | Steward ID |    |
 | Get steward | `/stewards/name/{firstname}/{lastname}` | GET   | First name, Last name |    |
 | Delete steward | `/stewards/id/{id}` | DELETE | Steward ID |    |
 | Create new steward | `/stewards/create` | POST |  | {"firstName": "firstName", "lastName":"lastName", "flights":[]}   |
 | Update steward | `/stewards/id/{id}` | PUT | Steward ID | {"firstName": "firstNameUpdate", "lastName":"lastNameUpdate", "flights":[]}   |
-
-
-| Get team      | `/{id}` |   GET   |  Team ID  |      |
-| Create new team | `/` |  POST |    |  { "id": ID_NUMBER, "name": "TEAM_NAME"}  |
-| Update team | `/{id}` |  PUT |  Team ID  |  |
-| Create new team | `/{id}` |  DELETE |  Team ID  |   |
-
+| Get all airports| `/airports/` | GET   |  |    |
+| Get airport | `/airports/id/{id}` | GET   | Airport ID |    |
+| Get airport | `/airports/city/{city}` | GET   | Airport city |    |
+| Get airport | `/airports/city/{country}` | GET   | Airport country |    |
+| Get airport | `/airports/city/{iata}` | GET   | Airport iata |    |
+| Get airport | `/airports/city/{name}` | GET   | Airport name |    |
+| Delete airport | `/airports/id/{id}` | DELETE | Airport ID |    |
+| Create new airport| `/airports/create` | POST |  | {"iata": "iata", "name": "name", "country": "country", "city": "city" }   |
+| Update airport | `/airports/id/{id}` | PUT | Airport ID | {"iata": "iata2", "name": "name2", "country": "country2", "city": "city2" }   |
 
 
 
