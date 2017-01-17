@@ -19,6 +19,11 @@ Manager has access to everything. Can create, update, delete all entities.
 Can view only Flights. Is able to create, update, delete flights with existing stewards, airplanes and airports. 
 
 ## Rest interface
+Runs on: [`http://localhost:8082/pa165/rest`](http://localhost:8082/pa165/rest)
+Project implements REST API for entities **Steward** and **Airport** and basic GET method for entities **Flight** and **Airplane**
+
+
+
 
 ## Team members
 * Richard Bariny - (učo: 461431,Github name: [Richardb953](https://github.com/Richardb953)) - team leader
