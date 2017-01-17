@@ -29,6 +29,8 @@ Project implements REST API for entities:
 
 | Title        | URL           | Method |  Params  | Data params (JSON) |
 | ------------- |:------------:| :-----:|:--------:| :-----:|
+| Get all flights | `/flights/` | GET   |  |    |
+| Get all airplanes | `/airplanes/` | GET   |  |    |
 | Get all stewards | `/stewards/` | GET   |  |    |
 | Get steward | `/stewards/id/{id}` | GET   | Steward ID |    |
 | Get steward | `/stewards/name/{firstname}/{lastname}` | GET   | First name, Last name |    |
@@ -45,6 +47,10 @@ Project implements REST API for entities:
 | Create new airport| `/airports/create` | POST |  | {"iata": "iata", "name": "name", "country": "country", "city": "city" }   |
 | Update airport | `/airports/id/{id}` | PUT | Airport ID | {"iata": "iata2", "name": "name2", "country": "country2", "city": "city2" }   |
 
+### Example usage commands:
+```
+curl -i -X GET http://localhost:8082/pa165/rest/airports
+```
 
 
 ## Team members
